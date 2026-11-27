@@ -8,7 +8,7 @@ const PORTFOLIO_DATA = {
     location: "Depok, Jawa Barat, Indonesia",
     education: "S1 Sistem Informasi, Universitas Bina Sarana Informatika",
     photo: "image/astifa3.jpg",
-    cvFile: "https://drive.google.com/file/d/1i5W-b4ppZePC-EWNLVKmspzbCqM48-cs/view?usp=drive_link",
+    cvFile: "https://drive.google.com/file/d/1L0N7ZOCWYTqUYgGVKqdjuVzyaqiDfP8u/view?usp=drive_link",
     bio: [
       `Lulusan baru S1 Sistem Informasi dengan pengalaman sebagai Data Analyst. Memiliki ketertarikan pada pengolahan data, analisis, serta visualisasi data untuk mendukung berbagai kebutuhan profesional.`,
       `Terampil menggunakan Microsoft Excel untuk pengolahan data, administrasi, dan penyusunan laporan, serta SQL untuk mengolah data dari database PostgreSQL melalui DBeaver. Berpengalaman mengembangkan dashboard untuk memantau kinerja bisnis dan aktivitas operasional menggunakan Microsoft Excel, Power BI, Tableau, Data Studio, dan Grafana. Selain itu, berpengalaman mengimplementasikan proses ETL menggunakan Pentaho Data Integration (PDI) untuk membangun data warehouse dan data mart.`,
