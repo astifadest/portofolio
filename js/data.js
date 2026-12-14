@@ -162,7 +162,7 @@ const PORTFOLIO_DATA = {
   certificateCategories: [
     { id: "all", label: "All" },
     { id: "bnsp", label: "BNSP" },
-    { id: "lbu", label: "Lembaga Bahasa UBSI" },
+    // { id: "lbu", label: "Lembaga Bahasa UBSI" },
     { id: "myskill", label: "MySkill" },
     { id: "pt", label: "PT Sumihai Teknologi Indonesia" },
     { id: "dqlab", label: "DQLab" },
@@ -172,7 +172,7 @@ const PORTFOLIO_DATA = {
 
   certificates: [
     { title: "Analis Program", category: "bnsp", year: "2026", issuerLabel: "BNSP", issuerColor: "#8DB5E8", image: "image/Analis Program.png", link: "https://drive.google.com/file/d/18NWJrSf0M4UCrurDz0C-cPVmtvCspyY-/view?usp=sharing" },
-    { title: "TOEFL Prediction Test", category: "lbu", year: "2026", issuerLabel: "Lembaga Bahasa UBSI", issuerColor: "#E99A91", image: "image/TOEFL.png", link: "https://drive.google.com/file/d/1N3n6MPQfqqmfFQPE8s1jzAzuaXLtet5J/view?usp=sharing" },
+    // { title: "TOEFL Prediction Test", category: "lbu", year: "2026", issuerLabel: "Lembaga Bahasa UBSI", issuerColor: "#E99A91", image: "image/TOEFL.png", link: "https://drive.google.com/file/d/1N3n6MPQfqqmfFQPE8s1jzAzuaXLtet5J/view?usp=sharing" },
     { title: "Exploring Microsoft Excel Home Tab", category: "myskill", year: "2026", issuerLabel: "My Skill", issuerColor: "#B5A0E3", image: "image/EXPLORING MICROSOFT EXCEL HOME TAB.png", link: "https://drive.google.com/file/d/1zhccyKtIzZ-Tot1d3t2qOPwB6_9tsZCq/view?usp=sharing" },
     { title: "Microsoft Excel Features", category: "myskill", year: "2026", issuerLabel: "My Skill", issuerColor: "#B5A0E3", image: "image/MICROSOFT EXCEL FEATURES.png", link: "https://drive.google.com/file/d/1w48nnkdEZZePDLg0tDWh3dGRZZifBi_X/view?usp=sharing" },
     { title: "Worksheet And Workbook In Microsoft Excel", category: "myskill", year: "2026", issuerLabel: "My Skill", issuerColor: "#B5A0E3", image: "image/WORKSHEET AND WORKBOOK IN MICROSOFT EXCEL.png", link: "https://drive.google.com/file/d/1aRYBFIrH5xZMqhipBRh6JYC58wTR59qE/view?usp=sharing" },
